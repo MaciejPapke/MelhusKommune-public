@@ -8,6 +8,21 @@ and a public-facing historical photo archive.
 > internal network paths have been removed or redacted. The code is shared here
 > as a portfolio piece.
 
+**Read it as source, not as a runnable app.** The data every script operates on - shapefiles,
+SOSI exports, drone photos, BIM models - is municipal and stays out of the repo, so nothing
+here runs end to end. What survives is the approach: how each task was framed, which library
+was chosen, and where the sharp edges were.
+
+Worth reading first, if you have five minutes:
+
+| Start here | Why |
+|---|---|
+| `Viltkartlegging/skape_produktark.py` | The biggest one: turns SOSI/shapefile data into per-property product sheets (PIL + Word), with map frames, legends and a fixed layout. |
+| `BlenderPython/` | Mesh cleanup for terrain/BIM: separation by meaning, decimation, texture selection - no ML, just rules. |
+| `ModelReader/` | A three.js viewer scaffold (loads `models/eye/eye.gltf`, not included) with the state handling around it. |
+| `CRS-sosi-shape/` | Norwegian SOSI &#8596; Shapefile, the format most of this work starts from. |
+
+
 ## What's in here
 
 | Folder | What it does |
